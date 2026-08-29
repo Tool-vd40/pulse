@@ -1,0 +1,31 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Пульс</title>
+        <link>https://tool-vd40.github.io/pulse/appcast.xml</link>
+        <description>Обновления Пульса</description>
+        <language>ru</language>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Fri, 29 Aug 2026 15:40:00 +0300</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <p>Первый выпуск.</p>
+                <ul>
+                    <li>Одна строка вместо графиков: что мешает Маку прямо сейчас.</li>
+                    <li>Виновник назван по имени, рядом кнопка «Закрыть».</li>
+                    <li>Вкладка «Процессы»: восемь самых прожорливых с долей и кнопкой.</li>
+                    <li>Замер канала по кнопке, внешний адрес и страна.</li>
+                    <li>Ни одного разрешения и ни одного запроса пароля.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/Tool-vd40/pulse/releases/download/1.0/Pulse.dmg"
+                length="2681498"
+                type="application/octet-stream"
+                sparkle:edSignature="9oJyjeuAT/7t4k7eDMGSsjUKJU0JS/wG/jLmAc4PaLYT2mLQUOUpA9laNLb5/VDGXbyJRM/ILvEwizSEmHyjDg==" />
+        </item>
+    </channel>
+</rss>
