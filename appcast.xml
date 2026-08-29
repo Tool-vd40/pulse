@@ -23,9 +23,9 @@
             ]]></description>
             <enclosure
                 url="https://github.com/Tool-vd40/pulse/releases/download/1.0/Pulse.dmg"
-                length="2681498"
+                length="2694488"
                 type="application/octet-stream"
-                sparkle:edSignature="9oJyjeuAT/7t4k7eDMGSsjUKJU0JS/wG/jLmAc4PaLYT2mLQUOUpA9laNLb5/VDGXbyJRM/ILvEwizSEmHyjDg==" />
+                sparkle:edSignature="7GW2Gk2X5l0dQJWNkWtyIVdja2CkP7I4X4v65/IS8OpFXPHXLt8CSRFxYx5DRucQoxo4szMRIY9mjryek6dNDg==" />
         </item>
     </channel>
 </rss>
